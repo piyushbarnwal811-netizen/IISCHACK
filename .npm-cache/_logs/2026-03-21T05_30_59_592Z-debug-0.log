@@ -1,0 +1,347 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.8.0
+2 info using node@v25.5.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\piyus\OneDrive\Desktop\adaptive-onboarding\.npmrc
+5 silly config load:file:C:\Users\piyus\.npmrc
+6 silly config load:file:C:\Users\piyus\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\piyus\OneDrive\Desktop\adaptive-onboarding\.npm-cache\_logs\2026-03-21T05_30_59_592Z-
+10 verbose logfile C:\Users\piyus\OneDrive\Desktop\adaptive-onboarding\.npm-cache\_logs\2026-03-21T05_30_59_592Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @google/generative-ai@^0.24.1
+15 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules/@types
+17 http fetch GET 200 https://registry.npmjs.org/@google%2fgenerative-ai 686ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai set size:undefined disposed:false
+19 silly placeDep ROOT @google/generative-ai@0.24.1 OK for: adaptive-onboarding@1.0.0 want: ^0.24.1
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\agent-base'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\bignumber.js'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\buffer-equal-constant-time'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\data-uri-to-buffer'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\ecdsa-sig-formatter'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\extend'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\formdata-polyfill'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\fetch-blob'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\gaxios'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\gcp-metadata'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\google-auth-library'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\google-logging-utils'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\https-proxy-agent'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\json-bigint'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\jwa'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\jws'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\long'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\node-domexception'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\node-fetch'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\p-retry'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\protobufjs'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\retry'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\undici-types'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\web-streams-polyfill'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\ws'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@google\\genai'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\retry'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\node'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\base64'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\fetch'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\aspromise'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\codegen'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\float'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\inquire'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\eventemitter'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\path'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\pool'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\utf8'
+57 silly reify ]
+58 silly reify moves {
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\agent-base': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.agent-base-2RdlHUgV',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\bignumber.js': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.bignumber.js-1zJ4Yy71',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\buffer-equal-constant-time': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.buffer-equal-constant-time-UfecxH1o',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\data-uri-to-buffer': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.data-uri-to-buffer-9NGPaXPa',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\ecdsa-sig-formatter': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.ecdsa-sig-formatter-juSDmlfg',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\extend': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.extend-7iuS7M2Z',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\formdata-polyfill': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.formdata-polyfill-8DiLHoAV',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\fetch-blob': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.fetch-blob-YnnMxHmY',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\gaxios': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.gaxios-Bdy2ThTN',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\gcp-metadata': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.gcp-metadata-4AaTzQj8',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\google-auth-library': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.google-auth-library-uv3L71VK',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\google-logging-utils': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.google-logging-utils-vwXCZ1rx',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\https-proxy-agent': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.https-proxy-agent-b3M21fSm',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\json-bigint': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.json-bigint-HL37KbEa',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\jwa': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.jwa-L0abtqHC',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\jws': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.jws-le9vDoXB',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\long': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.long-apgk49Vp',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\node-domexception': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.node-domexception-8xtn8QKs',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\node-fetch': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.node-fetch-OU0X8qJe',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\p-retry': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.p-retry-KvlXukQ5',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\protobufjs': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.protobufjs-P5PhVYVn',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\retry': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.retry-voyZ8HEu',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\undici-types': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.undici-types-frYhpOYq',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\web-streams-polyfill': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.web-streams-polyfill-1C4nJiEj',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\ws': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\.ws-CdGup4zt',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@google\\genai': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@google\\.genai-1oxLV74h',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\retry': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\.retry-URfGR30n',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\node': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@types\\.node-hDoUXGVt',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\base64': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.base64-D4oPJe7q',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\fetch': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.fetch-oqTju683',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\aspromise': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.aspromise-0sk5s3Yo',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\codegen': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.codegen-0L9p6zIQ',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\float': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.float-3yJzSAUy',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\inquire': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.inquire-i3PdkvNq',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\eventemitter': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.eventemitter-BFbE6DnV',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\path': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.path-J7uHOZ0w',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\pool': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.pool-KPUISwWa',
+58 silly reify   'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\utf8': 'C:\\Users\\piyus\\OneDrive\\Desktop\\adaptive-onboarding\\node_modules\\@protobufjs\\.utf8-q9uAPIpk'
+58 silly reify }
+59 silly audit bulk request {
+59 silly audit   '@napi-rs/canvas': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-android-arm64': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-darwin-arm64': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-darwin-x64': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-arm-gnueabihf': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-arm64-gnu': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-arm64-musl': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-riscv64-gnu': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-x64-gnu': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-linux-x64-musl': [ '0.1.80' ],
+59 silly audit   '@napi-rs/canvas-win32-x64-msvc': [ '0.1.80' ],
+59 silly audit   '@noble/hashes': [ '1.8.0' ],
+59 silly audit   '@paralleldrive/cuid2': [ '2.3.1' ],
+59 silly audit   '@xmldom/xmldom': [ '0.8.11' ],
+59 silly audit   accepts: [ '2.0.0' ],
+59 silly audit   'append-field': [ '1.0.0' ],
+59 silly audit   argparse: [ '1.0.10' ],
+59 silly audit   asap: [ '2.0.6' ],
+59 silly audit   'base64-js': [ '1.5.1' ],
+59 silly audit   bluebird: [ '3.4.7' ],
+59 silly audit   'body-parser': [ '2.2.2' ],
+59 silly audit   'buffer-from': [ '1.1.2' ],
+59 silly audit   busboy: [ '1.6.0' ],
+59 silly audit   bytes: [ '3.1.2' ],
+59 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+59 silly audit   'call-bound': [ '1.0.4' ],
+59 silly audit   'concat-stream': [ '1.6.2' ],
+59 silly audit   'content-disposition': [ '1.0.1' ],
+59 silly audit   'content-type': [ '1.0.5' ],
+59 silly audit   cookie: [ '0.7.2' ],
+59 silly audit   'cookie-signature': [ '1.2.2' ],
+59 silly audit   'core-util-is': [ '1.0.3' ],
+59 silly audit   cors: [ '2.8.6' ],
+59 silly audit   debug: [ '4.4.3' ],
+59 silly audit   depd: [ '2.0.0' ],
+59 silly audit   dezalgo: [ '1.0.4' ],
+59 silly audit   'dingbat-to-unicode': [ '1.0.1' ],
+59 silly audit   duck: [ '0.1.12' ],
+59 silly audit   'dunder-proto': [ '1.0.1' ],
+59 silly audit   'ee-first': [ '1.1.1' ],
+59 silly audit   encodeurl: [ '2.0.0' ],
+59 silly audit   'es-define-property': [ '1.0.1' ],
+59 silly audit   'es-errors': [ '1.3.0' ],
+59 silly audit   'es-object-atoms': [ '1.1.1' ],
+59 silly audit   'escape-html': [ '1.0.3' ],
+59 silly audit   etag: [ '1.8.1' ],
+59 silly audit   express: [ '5.2.1' ],
+59 silly audit   finalhandler: [ '2.1.1' ],
+59 silly audit   formidable: [ '3.5.4' ],
+59 silly audit   forwarded: [ '0.2.0' ],
+59 silly audit   fresh: [ '2.0.0' ],
+59 silly audit   'function-bind': [ '1.1.2' ],
+59 silly audit   'get-intrinsic': [ '1.3.0' ],
+59 silly audit   'get-proto': [ '1.0.1' ],
+59 silly audit   gopd: [ '1.2.0' ],
+59 silly audit   'has-symbols': [ '1.1.0' ],
+59 silly audit   hasown: [ '2.0.2' ],
+59 silly audit   'http-errors': [ '2.0.1' ],
+59 silly audit   'iconv-lite': [ '0.7.2' ],
+59 silly audit   immediate: [ '3.0.6' ],
+59 silly audit   inherits: [ '2.0.4' ],
+59 silly audit   'ipaddr.js': [ '1.9.1' ],
+59 silly audit   'is-promise': [ '4.0.0' ],
+59 silly audit   isarray: [ '1.0.0' ],
+59 silly audit   jszip: [ '3.10.1' ],
+59 silly audit   lie: [ '3.3.0' ],
+59 silly audit   lop: [ '0.4.2' ],
+59 silly audit   mammoth: [ '1.12.0' ],
+59 silly audit   'math-intrinsics': [ '1.1.0' ],
+59 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+59 silly audit   'merge-descriptors': [ '2.0.0' ],
+59 silly audit   'mime-db': [ '1.54.0', '1.52.0' ],
+59 silly audit   'mime-types': [ '3.0.2', '2.1.35' ],
+59 silly audit   minimist: [ '1.2.8' ],
+59 silly audit   mkdirp: [ '0.5.6' ],
+59 silly audit   ms: [ '2.1.3' ],
+59 silly audit   multer: [ '1.4.5-lts.2' ],
+59 silly audit   'type-is': [ '1.6.18', '2.0.1' ],
+59 silly audit   negotiator: [ '1.0.0' ],
+59 silly audit   'object-assign': [ '4.1.1' ],
+59 silly audit   'object-inspect': [ '1.13.4' ],
+59 silly audit   'on-finished': [ '2.4.1' ],
+59 silly audit   once: [ '1.4.0' ],
+59 silly audit   option: [ '0.2.4' ],
+59 silly audit   pako: [ '1.0.11' ],
+59 silly audit   parseurl: [ '1.3.3' ],
+59 silly audit   'path-is-absolute': [ '1.0.1' ],
+59 silly audit   'path-to-regexp': [ '8.3.0' ],
+59 silly audit   'pdf-parse': [ '2.4.5' ],
+59 silly audit   'pdfjs-dist': [ '5.4.296' ],
+59 silly audit   'process-nextick-args': [ '2.0.1' ],
+59 silly audit   'proxy-addr': [ '2.0.7' ],
+59 silly audit   qs: [ '6.15.0' ],
+59 silly audit   'range-parser': [ '1.2.1' ],
+59 silly audit   'raw-body': [ '3.0.2' ],
+59 silly audit   'readable-stream': [ '2.3.8' ],
+59 silly audit   router: [ '2.2.0' ],
+59 silly audit   'safe-buffer': [ '5.1.2' ],
+59 silly audit   'safer-buffer': [ '2.1.2' ],
+59 silly audit   send: [ '1.2.1' ],
+59 silly audit   'serve-static': [ '2.2.1' ],
+59 silly audit   setimmediate: [ '1.0.5' ],
+59 silly audit   setprototypeof: [ '1.2.0' ],
+59 silly audit   'side-channel': [ '1.1.0' ],
+59 silly audit   'side-channel-list': [ '1.0.0' ],
+59 silly audit   'side-channel-map': [ '1.0.1' ],
+59 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+59 silly audit   'sprintf-js': [ '1.0.3' ],
+59 silly audit   statuses: [ '2.0.2' ],
+59 silly audit   streamsearch: [ '1.1.0' ],
+59 silly audit   string_decoder: [ '1.1.1' ],
+59 silly audit   toidentifier: [ '1.0.1' ],
+59 silly audit   typedarray: [ '0.0.6' ],
+59 silly audit   underscore: [ '1.13.8' ],
+59 silly audit   unpipe: [ '1.0.0' ],
+59 silly audit   'util-deprecate': [ '1.0.2' ],
+59 silly audit   vary: [ '1.1.2' ],
+59 silly audit   wrappy: [ '1.0.2' ],
+59 silly audit   xmlbuilder: [ '10.1.1' ],
+59 silly audit   xtend: [ '4.0.2' ],
+59 silly audit   '@google/generative-ai': [ '0.24.1' ]
+59 silly audit }
+60 http cache @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 1ms (cache hit)
+61 silly tarball no local data for @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz. Extracting by manifest.
+62 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 338ms
+63 silly audit report {}
+64 http fetch GET 200 https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 566ms (cache miss)
+65 silly ADD node_modules/@google/generative-ai
+66 silly REMOVE node_modules/@protobufjs/utf8
+67 silly REMOVE node_modules/@protobufjs/pool
+68 silly REMOVE node_modules/@protobufjs/path
+69 silly REMOVE node_modules/@protobufjs/eventemitter
+70 silly REMOVE node_modules/@protobufjs/inquire
+71 silly REMOVE node_modules/@protobufjs/float
+72 silly REMOVE node_modules/@protobufjs/codegen
+73 silly REMOVE node_modules/@protobufjs/aspromise
+74 silly REMOVE node_modules/@protobufjs/fetch
+75 silly REMOVE node_modules/@protobufjs/base64
+76 silly REMOVE node_modules/@types/node
+77 silly REMOVE node_modules/@types/retry
+78 silly REMOVE node_modules/@google/genai
+79 silly REMOVE node_modules/ws
+80 silly REMOVE node_modules/web-streams-polyfill
+81 silly REMOVE node_modules/undici-types
+82 silly REMOVE node_modules/retry
+83 silly REMOVE node_modules/protobufjs
+84 silly REMOVE node_modules/p-retry
+85 silly REMOVE node_modules/node-fetch
+86 silly REMOVE node_modules/node-domexception
+87 silly REMOVE node_modules/long
+88 silly REMOVE node_modules/jws
+89 silly REMOVE node_modules/jwa
+90 silly REMOVE node_modules/json-bigint
+91 silly REMOVE node_modules/https-proxy-agent
+92 silly REMOVE node_modules/google-logging-utils
+93 silly REMOVE node_modules/google-auth-library
+94 silly REMOVE node_modules/gcp-metadata
+95 silly REMOVE node_modules/gaxios
+96 silly REMOVE node_modules/fetch-blob
+97 silly REMOVE node_modules/formdata-polyfill
+98 silly REMOVE node_modules/extend
+99 silly REMOVE node_modules/ecdsa-sig-formatter
+100 silly REMOVE node_modules/data-uri-to-buffer
+101 silly REMOVE node_modules/buffer-equal-constant-time
+102 silly REMOVE node_modules/bignumber.js
+103 silly REMOVE node_modules/agent-base
+104 verbose cwd C:\Users\piyus\OneDrive\Desktop\adaptive-onboarding
+105 verbose os Windows_NT 10.0.26200
+106 verbose node v25.5.0
+107 verbose npm  v11.8.0
+108 verbose exit 0
+109 info ok

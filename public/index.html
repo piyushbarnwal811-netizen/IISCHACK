@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Adaptive Onboarding</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 80px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        .note {
+            font-size: 12px;
+            color: gray;
+            margin-top: 15px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🚀 AI Adaptive Onboarding</h1>
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+
+            <label>📄 Upload Resume</label>
+            <input type="file" name="resume" accept=".txt,.pdf,.docx" required>
+
+            <label>📑 Upload Job Description</label>
+            <input type="file" name="jd" accept=".txt,.pdf,.docx" required>
+
+            <button type="submit">Generate Pathway</button>
+
+            <p class="note">
+                Supported formats: .txt, .pdf, .docx
+            </p>
+
+        </form>
+
+        <div class="footer">
+            💡 Tip: Make sure your files contain skills like Python, Java, SQL, etc.
+        </div>
+    </div>
+
+</body>
+</html>
