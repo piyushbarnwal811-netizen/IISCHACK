@@ -77,6 +77,6 @@ Our AI-powered Resume Analyzer uses Gemini API to compare resumes with job descr
 - Resume history tracking
 - More accurate AI suggestions
 
-## 👥 Team
+## Team name - PPCODERS
 - piyush kumar barnwal (Developer)
 - palak kuamri (Demo Explanation)
